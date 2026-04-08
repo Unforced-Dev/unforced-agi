@@ -1,6 +1,6 @@
 {
   "name": "unforced-agi",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "CLI tooling for the UnforcedAGI personal agent framework",
   "license": "MIT",
   "type": "module",

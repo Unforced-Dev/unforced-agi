@@ -1,0 +1,17 @@
+{
+  "name": "unforced-agi",
+  "version": "0.0.1",
+  "description": "CLI tooling for the UnforcedAGI personal agent framework",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "unforced-agi": "./bin/unforced-agi.ts"
+  },
+  "scripts": {
+    "dev": "bun run bin/unforced-agi.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}

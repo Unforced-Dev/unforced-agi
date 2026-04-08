@@ -1,0 +1,11 @@
+node_modules/
+bun.lockb
+dist/
+build/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.swp
+.idea/
+.vscode/

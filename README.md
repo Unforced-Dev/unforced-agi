@@ -16,11 +16,25 @@ UnforcedAGI is a pattern for running a single Claude Code session as your person
 
 A user's personal instance lives in `~/UnforcedAGI/` (a separate private repo) and uses the tooling from this package.
 
-## Install (future)
+## Install
 
 ```bash
 bun install -g github:Unforced-Dev/unforced-agi
 ```
+
+## Usage
+
+```bash
+unforced-agi launch    # start (or attach to) your UnforcedAGI session in tmux
+unforced-agi help      # show help
+unforced-agi version   # show version
+```
+
+`launch` creates a tmux session named `unforcedagi` rooted at `~/UnforcedAGI`,
+runs `claude` inside it, and attaches your terminal. Detach any time with
+`Ctrl-b d` — the session keeps running in the background. Run `launch` again
+to reattach. Requires `tmux` and `claude` on your `PATH`, and `~/UnforcedAGI`
+to exist.
 
 ## Roadmap
 
